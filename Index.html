@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>ليندا لتعلّم اللغات</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* تنسيق إضافي لجعل المربعات قابلة للنقر */
+    .feature-box {
+      cursor: pointer;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .feature-box:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    .languages li {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      list-style: none;
+      margin: 5px 0;
+    }
+
+    .languages img {
+      width: 40px;
+      height: 40px;
+    }
+  </style>
+</head>
+<body>
+  <!-- رأس الصفحة -->
+  <header>
+    <div class="overlay">
+      <h1>ليندا لتعلّم اللغات</h1>
+      <nav>
+        <ul>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- المحتوى الرئيسي -->
+  <main>
+    <section class="intro">
+      <h2>مرحباً بك في ليندا</h2>
+      <p>تعلّم لغات العالم بأسلوب ممتع وسهل، مع دورات احترافية ومدرّبين متميزين.</p>
+      <button class="start-btn" onclick="location.href='#languages'">ابدأ رحلتك في تعلّم اللغات</button>
+    </section>
+
+    <section id="languages">
+      <h2>اختر لغتك المفضلة وابدأ الآن 🌍</h2>
+      <ul class="languages">
+        <li><img src="https://flagcdn.com/w40/gb.png" alt="علم إنجلترا"> 
+          <button onclick="location.href='english.html'">الإنجليزية</button>
+        </li>
+
+        <li><img src="https://flagcdn.com/w40/es.png" alt="علم إسبانيا"> 
+          <button onclick="location.href='spanish.html'">الإسبانية</button>
+        </li>
+
+        <li><img src="https://flagcdn.com/w40/fr.png" alt="علم فرنسا"> 
+          <button onclick="location.href='french.html'">الفرنسية</button>
+        </li>
+
+        <li><img src="https://flagcdn.com/w40/kr.png" alt="علم كوريا"> 
+          <button onclick="location.href='korean.html'">الكورية</button>
+        </li>
+
+        <li><img src="https://flagcdn.com/w40/tr.png" alt="علم تركيا"> 
+          <button onclick="location.href='turkish.html'">التركية</button>
+        </li>
+
+        <li><img src="https://flagcdn.com/w40/cn.png" alt="علم الصين"> 
+          <button onclick="location.href='chinese.html'">الصينية</button>
+        </li>
+
+        <li><img src="https://flagcdn.com/w40/jp.png" alt="علم اليابان"> 
+          <button onclick="location.href='japanese.html'">اليابانية</button>
+        </li>
+      </ul>
+    </section>
+
+    <br><br>
+
+    <!-- قسم المميزات -->
+    <section class="features">
+      <h2>مميزات ليندا</h2>
+      <div class="features-container">
+        
+        <div class="feature-box" onclick="location.href='speaking.html'">
+          <span class="icon">🗣️</span>
+          <h3>محادثات واقعية</h3>
+          <p>تمرّن على التحدث بثقة من خلال محادثات تحاكي الحياة اليومية مع متحدثين أصليين.</p>
+        </div>
+
+        <div class="feature-box" onclick="location.href='audio.html'">
+          <span class="icon">🎧</span>
+          <h3>دروس صوتية ممتعة</h3>
+          <p>تعلم اللغة في أي وقت عبر دروس مسجلة بصوت واضح وتدريبات عملية.</p>
+        </div>
+
+        <div class="feature-box" onclick="location.href='certificate.html'">
+          <span class="icon">🏅</span>
+          <h3>شهادات معتمدة</h3>
+          <p>احصل على شهادة بعد إتمام كل مستوى تُثبت مهاراتك في اللغة.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- التذييل -->
+  <footer>
+    <p>© 2025 جميع الحقوق محفوظة لموقع ليندا لتعلّم اللغات</p>
+  </footer>
+</body>
+</html>

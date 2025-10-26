@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>ليندا لتعلّم اللغات - Bootstrap</title>
+
+  <!-- ربط Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #f7f3ee; /* بيج هادئ */
+      color: #4b2e1e; /* بني غامق */
+      font-family: 'Cairo', sans-serif;
+    }
+
+    .navbar {
+      background-color: #4b2e1e;
+    }
+
+    .navbar-brand, .nav-link {
+      color: #f7f3ee !important;
+      font-weight: bold;
+    }
+
+    .intro {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .btn-custom {
+      background-color: #4b2e1e;
+      color: #f7f3ee;
+      border-radius: 30px;
+      padding: 10px 25px;
+      font-weight: bold;
+    }
+
+    .btn-custom:hover {
+      background-color: #6b4426;
+      color: white;
+    }
+
+    .feature-icon {
+      font-size: 40px;
+    }
+
+    footer {
+      background-color: #4b2e1e;
+      color: #f7f3ee;
+      text-align: center;
+      padding: 10px;
+      margin-top: 40px;
+    }
+
+    .flag-circle {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 2px solid #4b2e1e;
+    }
+
+    .flag-circle img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- رأس الصفحة -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="#">ليندا لتعلّم اللغات</a>
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="about.html">من نحن</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">تواصل معنا</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- مقدمة -->
+  <section class="intro">
+    <h2 class="mb-3">مرحباً بك في ليندا</h2>
+    <p>تعلّم لغات العالم بأسلوب ممتع وسهل، مع دورات احترافية ومدرّبين متميزين.</p>
+    <button class="btn btn-custom mt-3" onclick="location.href='#languages'">ابدأ رحلتك في تعلّم اللغات</button>
+  </section>
+
+  <!-- قسم اللغات -->
+  <section id="languages" class="container text-center mb-5">
+    <h3 class="mb-4">اختر لغتك المفضلة وابدأ الآن 🌍</h3>
+    <div class="row justify-content-center g-4">
+      
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="flag-circle mx-auto mb-2">
+          <img src="https://flagcdn.com/w40/gb.png" alt="علم إنجلترا">
+        </div>
+        <button class="btn btn-outline-dark w-100">الإنجليزية</button>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="flag-circle mx-auto mb-2">
+          <img src="https://flagcdn.com/w40/es.png" alt="علم إسبانيا">
+        </div>
+        <button class="btn btn-outline-dark w-100">الإسبانية</button>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="flag-circle mx-auto mb-2">
+          <img src="https://flagcdn.com/w40/fr.png" alt="علم فرنسا">
+        </div>
+        <button class="btn btn-outline-dark w-100">الفرنسية</button>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="flag-circle mx-auto mb-2">
+          <img src="https://flagcdn.com/w40/kr.png" alt="علم كوريا">
+        </div>
+        <button class="btn btn-outline-dark w-100">الكورية</button>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="flag-circle mx-auto mb-2">
+          <img src="https://flagcdn.com/w40/tr.png" alt="علم تركيا">
+        </div>
+        <button class="btn btn-outline-dark w-100">التركية</button>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="flag-circle mx-auto mb-2">
+          <img src="https://flagcdn.com/w40/cn.png" alt="علم الصين">
+        </div>
+        <button class="btn btn-outline-dark w-100">الصينية</button>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="flag-circle mx-auto mb-2">
+          <img src="https://flagcdn.com/w40/jp.png" alt="علم اليابان">
+        </div>
+        <button class="btn btn-outline-dark w-100">اليابانية</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- قسم المميزات -->
+  <section class="container mb-5">
+    <h3 class="text-center mb-4">مميزات ليندا</h3>
+    <div class="row g-4 text-center">
+      <div class="col-md-4">
+        <div class="card p-4 shadow-sm h-100">
+          <div class="feature-icon mb-3">🗣️</div>
+          <h5>محادثات واقعية</h5>
+          <p>تمرّن على التحدث بثقة من خلال محادثات تحاكي الحياة اليومية.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card p-4 shadow-sm h-100">
+          <div class="feature-icon mb-3">🎧</div>
+          <h5>دروس صوتية ممتعة</h5>
+          <p>تعلم اللغة في أي وقت عبر دروس مسجلة بصوت واضح وتدريبات عملية.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card p-4 shadow-sm h-100">
+          <div class="feature-icon mb-3">🏅</div>
+          <h5>شهادات معتمدة</h5>
+          <p>احصل على شهادة بعد إتمام كل مستوى تُثبت مهاراتك في اللغة.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 جميع الحقوق محفوظة لموقع ليندا لتعلّم اللغات</p>
+  </footer>
+
+  <!-- سكربت Bootstrap -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,240 @@
+/* الإعدادات الأساسية */
+body {
+    font-family: "Cairo", "Tahoma", serif;
+    background-color: #f7f1e3; /* بيج هادئ */
+    color: #4e342e;
+    margin: 0;
+    padding: 0;
+    direction: rtl;
+    line-height: 1.8;
+    overflow-x: hidden;
+  }
+  
+  /* رأس الصفحة بخلفية جميلة */
+  header {
+    background: url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1900&q=80') no-repeat center center;
+    background-size: cover;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+    position: relative;
+  }
+
+  header .overlay {
+    background-color: rgba(79, 55, 43, 0.8);
+    padding: 40px;
+    border-radius: 12px;
+    display: inline-block;
+  }
+  
+  header h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+  }
+  
+  /* قائمة التنقل */
+  nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0;
+  }
+  
+  nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+  }
+  
+  nav a {
+    color: #ffebcd;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  
+  nav a:hover {
+    color: #fff;
+    text-decoration: underline;
+  }
+  
+  /* القسم التعريفي */
+  .intro {
+    text-align: center;
+    padding: 50px 20px 30px;
+  }
+  
+  .intro h2 {
+    color: #3e2723;
+    font-size: 26px;
+    margin-bottom: 10px;
+  }
+  
+  .intro p {
+    font-size: 18px;
+    margin-bottom: 25px;
+  }
+  
+  /* زر البدء */
+  .start-btn {
+    background-color: #8d6e63;
+    color: #fff;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  }
+  
+  .start-btn:hover {
+    background-color: #5d4037;
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+  }
+  
+  /* قائمة اللغات بشكل دوائر مع أعلام */
+  .languages {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 30px;
+  }
+  
+  .languages li {
+    background-color: #d7ccc8;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    text-align: center;
+    font-weight: bold;
+    font-size: 16px;
+    border: 2px solid #5d4037;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .languages li:hover {
+    background-color: #a1887f;
+    color: white;
+    transform: scale(1.1);
+  }
+  
+  .languages img {
+    width: 35px;
+    height: 25px;
+    margin-bottom: 8px;
+    border-radius: 4px;
+  }
+  
+  /* قسم مميزات ليندا */
+.features {
+    background-color: #f8f3ec; /* بيج فاتح */
+    text-align: center;
+    padding: 60px 20px;
+    border-top: 2px solid #b08968; /* بني فاتح */
+  }
+  
+  .features h2 {
+    font-size: 2em;
+    color: #5b3a29; /* بني غامق */
+    font-weight: bold;
+    margin-bottom: 40px;
+  }
+  
+  .features-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+  }
+  
+  .feature-box {
+    background-color: #fff;
+    border: 2px solid #d6c3b3;
+    border-radius: 20px;
+    width: 270px;
+    padding: 25px;
+    box-shadow: 0 4px 10px rgba(91, 58, 41, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .feature-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 6px 15px rgba(91, 58, 41, 0.2);
+  }
+  
+  .icon {
+    display: inline-block;
+    background-color: #b08968;
+    color: white;
+    font-size: 2em;
+    border-radius: 50%;
+    padding: 20px;
+    margin-bottom: 15px;
+  }
+  
+  .feature-box h3 {
+    color: #5b3a29;
+    font-size: 1.3em;
+    margin-bottom: 10px;
+    font-weight: bold;
+  }
+  
+  .feature-box p {
+    color: #6b4f3b;
+    font-size: 0.95em;
+    line-height: 1.6;
+  }
+  /* التذييل */
+  footer {
+    background-color: #5d4037;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+  }
+  /* أزرار اللغات */
+.languages button {
+  background-color: #8d6e63; /* نفس لون أزرار البدء */
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 15px;
+  margin-top: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+}
+
+.languages button:hover {
+  background-color: #5d4037; /* أغمق عند المرور */
+  transform: scale(1.05);
+  box-shadow: 0 5px 10px rgba(0,0,0,0.25);
+}
+
+/* لضبط الصورة والنص في نفس السطر */
+.languages li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.languages img {
+  width: 40px;
+  height: 28px;
+  margin-bottom: 6px;
+  border-radius: 4px;
+}
